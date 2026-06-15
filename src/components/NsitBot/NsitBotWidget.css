@@ -123,3 +123,56 @@
 }
 
 .close-btn-styled:hover { background: rgba(239, 68, 68, 0.8); transform: rotate(90deg); }
+
+/* WhatsApp Side Bar Style */
+.whatsapp-side-bar {
+  position: absolute;
+  bottom: 90px;
+  right: 7.5px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(37, 211, 102, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 9998;
+  animation: float-wa 5s ease-in-out infinite;
+}
+
+.whatsapp-side-bar:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-icon {
+  width: 35px;
+  height: 35px;
+  z-index: 2;
+}
+
+.whatsapp-pulse {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #25D366;
+  opacity: 0.4;
+  animation: pulse-ring-wa 2.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+  z-index: 1;
+}
+
+@keyframes pulse-ring-wa {
+  0% { transform: scale(0.9); opacity: 0.6; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@keyframes float-wa {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}

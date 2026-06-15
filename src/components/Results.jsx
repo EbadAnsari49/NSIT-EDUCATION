@@ -1,4 +1,7 @@
 import React from 'react';
+import resultImg from '../assets/result.jpg';
+import student1 from '../assets/student1.jpeg';
+import student2 from '../assets/student2.jpeg';
 
 const Results = () => {
   const toppers = [
@@ -8,7 +11,7 @@ const Results = () => {
       score: '93%',
       color: 'nsitRed',
       achievement: 'Excellence in Mathematics',
-      img: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1974&auto=format&fit=crop'
+      img: student1
     },
     {
       name: 'Zeenat',
@@ -16,23 +19,19 @@ const Results = () => {
       score: '92%',
       color: 'nsitBlue',
       achievement: 'Highest in Biology',
-      img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=2070&auto=format&fit=crop'
+      img: student2
     }
   ];
 
   return (
     <section id="results" className="py-32 bg-gray-50 relative overflow-hidden">
-              {/* Background Video */}
+              {/* Background Image */}
             <div className="absolute inset-0 z-0">
-                <video
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  className="w-full h-full object-cover opacity-40"
-                  >
-                  <source src="/public/Video/Background.mp4" type="video/mp4" />
-                </video>
+                <img 
+                  src={resultImg} 
+                  alt="Results Background" 
+                  className="w-full h-full object-cover object-center opacity-40"
+                />
 
           <div className="absolute inset-0 bg-linear-to-b from-gray-50 via-transparent to-gray-50"></div>
         </div>
@@ -43,7 +42,7 @@ const Results = () => {
         <div className="text-center mb-32">
           <div className="inline-block relative mb-12 group">
             <div className="absolute -inset-8 bg-nsitRed blur-3xl opacity-10 group-hover:opacity-30 transition-opacity"></div>
-            <h2 className="text-6xl md:text-9xl font-black text-gray-900 tracking-tighter uppercase relative">
+            <h2 className="text-5xl sm:text-7xl lg:text-[8vw] font-black text-gray-900 tracking-tighter uppercase relative">
               OUR <span className="text-nsitRed italic">LEGACY</span>
             </h2>
           </div>
@@ -92,7 +91,7 @@ const Results = () => {
                 {/* Bottom Signature Line */}
                 <div className="mt-12 flex items-center justify-center gap-4 relative z-10">
                   <div className="w-8 h-[2px] bg-gray-200"></div>
-                  <span className="text-[10px] font-black text-gray-300 uppercase tracking-[0.5em]">Honor Student</span>
+                  <span className="text-[10px] font-black text-gray-800 uppercase tracking-[0.5em]">Honor Student</span>
                   <div className="w-8 h-[2px] bg-gray-200"></div>
                 </div>
 

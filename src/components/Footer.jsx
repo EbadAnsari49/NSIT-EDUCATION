@@ -10,9 +10,8 @@ const Footer = () => {
           
           <div className="flex-1 space-y-12">
             <h2 className="text-4xl md:text-6xl font-black text-gray-900 tracking-tighter uppercase leading-none">
-              NSIT <br />
-              <span className="text-nsitBlue">EDUCATION</span> <br />
-              <span className="text-nsitRed">CENTER</span>
+              SHIFA <br />
+              <span className="text-nsitRed transition-all group-hover:italic">CLASSES</span>
             </h2>
             <div className="flex space-x-2">
               <div className="w-10 h-10 bg-nsitBlue rounded-full"></div>
@@ -34,21 +33,26 @@ const Footer = () => {
             <div className="space-y-6">
               <span className="text-[10px] font-black uppercase tracking-[0.5em] text-nsitRed block mb-8">Location</span>
               <address className="not-italic text-lg font-bold text-gray-400 leading-relaxed uppercase tracking-widest">
-                1st Floor Above <br />Axis Bank ATM, <br />Near Asrar Hotel, <br />Bhiwandi - 421302
+                Shop No.8 Basement Floor, <br />Nasheman-e-Zohra Apt, <br />Huda College Road, <br />Near Kotergate Masjid, <br />Bhiwandi - 421302
               </address>
             </div>
           </div>
 
         </div>
 
-        <div className="pt-12 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-8">
-          <p className="text-[10px] font-black text-gray-400 uppercase tracking-[0.4em]">
-            Â© {new Date().getFullYear()} NSIT EDUCATION CENTER - ALL RIGHTS RESERVED
-          </p>
+        <div className="pt-12 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+          <div className="flex flex-col items-center md:items-start space-y-2">
+            <p className="text-[10px] font-black text-gray-400 uppercase tracking-[0.4em]">
+              © {new Date().getFullYear()} SHIFA CLASSES - ALL RIGHTS RESERVED
+            </p>
+            <p className="text-[10px] font-black text-nsitBlue uppercase tracking-[0.4em]">
+              Developed By Ebad Ansari
+            </p>
+          </div>
           <div className="flex items-center gap-4 text-[10px] font-black text-gray-900 uppercase tracking-[0.4em]">
-            <span>Shahana Education Society</span>
+            <span>Mushahid Sir</span>
             <span className="w-1 h-1 bg-nsitRed rounded-full"></span>
-            <span>MAH/338/2021</span>
+            <span>Since 2014</span>
           </div>
         </div>
 
@@ -56,7 +60,7 @@ const Footer = () => {
 
       {/* Extreme Poster Background Elements */}
       <div className="absolute bottom-[-10%] left-[-5%] text-[30vw] font-black text-gray-50 opacity-[0.05] select-none pointer-events-none tracking-tighter uppercase leading-none">
-        2008
+        2014
       </div>
     </footer>
   );

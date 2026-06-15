@@ -41,8 +41,8 @@ const Navbar = () => {
           <div className={`relative flex justify-between items-center h-20 px-10 transition-all duration-700 ${scrolled ? 'bg-white/40 backdrop-blur-3xl rounded-[2rem] shadow-2xl border border-white/50' : 'bg-transparent'}`}>
             
             <Link to="/" className="flex-shrink-0 flex items-center group cursor-pointer">
-              <h1 className="text-2xl md:text-3xl font-black tracking-tighter text-nsitBlue leading-none">
-                NSIT <span className="text-nsitRed transition-all group-hover:italic">EDU</span>
+              <h1 className="text-2xl md:text-3xl font-black tracking-tighter text-nsitBlue leading-none uppercase">
+                SHIFA <span className="text-nsitRed transition-all group-hover:italic">CLASSES</span>
               </h1>
             </Link>
             

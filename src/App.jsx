@@ -59,7 +59,7 @@ function App() {
         <div id="custom-cursor" ref={cursorRef}></div>
         <ScrollToTop />
         <Navbar />
-        <main className="pt-20"> {/* Added pt-20 for fixed navbar */}
+        <main className=""> {/* Removed pt-20 to allow content to start at the top under fixed navbar */}
           <Routes>
             <Route path="/" element={
               <div id="home" className="relative flex flex-col">
